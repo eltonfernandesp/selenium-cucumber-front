@@ -1,0 +1,25 @@
+# ========== BUILD ==========
+target/
+
+# ========== IDE ==========
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# ========== TEST RESULTS ==========
+test-results/*.pdf
+test-results/*.html
+test-results/*.json
+test-results/*.xml
+src/test/resources/test-results/
+
+# Mantém a pasta test-results no repositório (via .gitkeep)
+!test-results/.gitkeep
+
+# ========== REPORTS ==========
+reports/
+
+# ========== OS ==========
+.DS_Store
+Thumbs.db
